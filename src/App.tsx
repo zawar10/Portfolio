@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import { Toaster } from 'sonner'
 import { AmbientBackground } from './components/layout/AmbientBackground'
 import { FloatingNavbar } from './components/layout/FloatingNavbar'
@@ -71,6 +72,7 @@ export default function App() {
           },
         }}
       />
+      <SpeedInsights />
     </>
   )
 }
